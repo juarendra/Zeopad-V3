@@ -1,0 +1,31 @@
+{
+  "name": "Zeopad V3",
+  "vendorId": "0x3454",
+  "productId": "0x5446",
+  "keycodes": ["qmk_lighting"],
+  "menus": ["qmk_rgblight"],
+  "matrix": {"rows": 1, "cols": 12},
+  "layouts": {
+    "keymap": [
+      [
+        {"c": "#cccccc"},
+        "0,0",
+        "0,1",
+        "0,2",
+        "0,3",
+        "0,4",
+        "0,5",
+        "0,6",
+        "0,7",
+        {"x": 0.5},
+        "0,8\n\n\n\n\n\n\n\n\ne0",
+        {"x": 0.5},
+        "0,9\n\n\n\n\n\n\n\n\ne1",
+        {"x": 0.5},
+        "0,10\n\n\n\n\n\n\n\n\ne2",
+        {"x": 0.5},
+        "0,11\n\n\n\n\n\n\n\n\ne3"
+      ]
+    ]
+  }
+}

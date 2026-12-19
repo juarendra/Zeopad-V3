@@ -1,0 +1,41 @@
+name: Build firmware
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'keyboards/**'
+      - '.github/workflows/build.yml'
+  pull_request:
+    paths:
+      - 'keyboards/**'
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: zeopad/v3 default
+    runs-on: ubuntu-latest
+    container: ghcr.io/qmk/qmk_cli
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Install QMK firmware tree
+        run: |
+          git clone --depth 1 https://github.com/qmk/qmk_firmware qmk_firmware
+          cd qmk_firmware
+          git submodule update --init --recursive --depth 1
+          cp -r ../keyboards/zeopad keyboards/
+
+      - name: Compile
+        working-directory: qmk_firmware
+        run: qmk compile -kb zeopad/v3 -km default
+
+      - name: Upload firmware
+        uses: actions/upload-artifact@v7
+        with:
+          name: zeopad_v3_default
+          include-hidden-files: true
+          path: |
+            qmk_firmware/*.bin
+            qmk_firmware/.build/*.hex

@@ -1,0 +1,12 @@
+# QMK build artifacts
+*.bin
+*.hex
+*.elf
+*.lst
+*.map
+*.obj
+*.o
+.build/
+
+# Local QMK build tree (kept outside the repo, see README)
+qmk_firmware/

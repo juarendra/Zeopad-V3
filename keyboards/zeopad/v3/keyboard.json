@@ -1,0 +1,39 @@
+{
+    "usb": {
+        "shared_endpoint": {
+            "keyboard": true
+        }
+    },
+    "matrix_pins": {
+        "rows": ["A0"],
+        "cols": ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "B0", "B1", "B2", "B8", "B12"]
+    },
+    "diode_direction": "COL2ROW",
+    "development_board": "blackpill_f401",
+    "ws2812": {
+        "pin": "B14"
+    },
+    "rgblight": {
+        "driver": "ws2812",
+        "led_count": 16,
+        "animations": {
+            "alternating": true,
+            "breathing": true,
+            "christmas": true,
+            "knight": true,
+            "rainbow_mood": true,
+            "rainbow_swirl": true,
+            "rgb_test": true,
+            "snake": true,
+            "static_gradient": true,
+            "twinkle": true
+        },
+        "default": {
+            "hue": 213
+        },
+        "brightness_steps": 8,
+        "max_brightness": 150,
+        "saturation_steps": 8,
+        "sleep": true
+    }
+}

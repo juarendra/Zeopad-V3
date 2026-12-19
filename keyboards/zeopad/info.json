@@ -1,0 +1,47 @@
+{
+    "keyboard_name": "Zeopad V3",
+    "manufacturer": "Positron Electronic",
+    "url": "https://github.com/juarendra/Zeopad-V3",
+    "maintainer": "Positron Electronic",
+    "features": {
+        "bootmagic": true,
+        "command": false,
+        "console": false,
+        "encoder": true,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true
+    },
+    "usb": {
+        "vid": "0x3454",
+        "pid": "0x5446",
+        "device_version": "0.1.0"
+    },
+    "encoder": {
+        "rotary": [
+            {"pin_a": "C13", "pin_b": "C14", "resolution": 4},
+            {"pin_a": "B12", "pin_b": "B8", "resolution": 4},
+            {"pin_a": "B15", "pin_b": "B13", "resolution": 4},
+            {"pin_a": "C15", "pin_b": "A10", "resolution": 4}
+        ]
+    },
+    "debounce": 5,
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"matrix": [0, 0], "x": 0, "y": 0},
+                {"matrix": [0, 1], "x": 1, "y": 0},
+                {"matrix": [0, 2], "x": 2, "y": 0},
+                {"matrix": [0, 3], "x": 3, "y": 0},
+                {"matrix": [0, 4], "x": 4, "y": 0},
+                {"matrix": [0, 5], "x": 5, "y": 0},
+                {"matrix": [0, 6], "x": 6, "y": 0},
+                {"matrix": [0, 7], "x": 7, "y": 0},
+                {"matrix": [0, 8], "x": 8, "y": 0},
+                {"matrix": [0, 9], "x": 9, "y": 0},
+                {"matrix": [0, 10], "x": 10, "y": 0},
+                {"matrix": [0, 11], "x": 11, "y": 0}
+            ]
+        }
+    }
+}
