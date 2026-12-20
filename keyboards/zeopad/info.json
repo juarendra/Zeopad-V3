@@ -19,10 +19,10 @@
     },
     "encoder": {
         "rotary": [
-            {"pin_a": "C13", "pin_b": "C14", "resolution": 4},
-            {"pin_a": "B12", "pin_b": "B8", "resolution": 4},
-            {"pin_a": "B15", "pin_b": "B13", "resolution": 4},
-            {"pin_a": "C15", "pin_b": "A10", "resolution": 4}
+            {"pin_a": "B3", "pin_b": "B4", "resolution": 4},
+            {"pin_a": "B6", "pin_b": "B7", "resolution": 4},
+            {"pin_a": "A5", "pin_b": "A4", "resolution": 4},
+            {"pin_a": "A2", "pin_b": "A1", "resolution": 4}
         ]
     },
     "debounce": 5,

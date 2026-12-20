@@ -12,11 +12,11 @@ Successor of [Zeapad-Pro](https://github.com/juarendra/Zeapad-Pro-QMK-VIA).
 |---|---|
 | MCU | STM32F401 (Black Pill F401, `blackpill_f401`) |
 | Firmware | QMK, VIA programmable |
-| Keys | 8 keys + 4 encoder pushes, 1×12 direct-pin matrix (COL2ROW) |
+| Keys | 8 keys + 4 encoder pushes, 1×12 direct-pin (to GND) |
 | Encoders | 4× EC11 (resolution 4), per-layer encoder maps |
 | MIDI | USB MIDI controller (`MIDI_ADVANCED`), 4 encoder CC groups |
 | Macros | 32 slots, wear-levelled EEPROM 4 KB logical / 8 KB backing |
-| RGB | WS2812 underglow, 16 LEDs (pin B14) |
+| RGB | Disabled |
 | Bootloader | STM32 DFU |
 | USB | VID `0x3454` / PID `0x5446` |
 
@@ -24,13 +24,12 @@ Successor of [Zeapad-Pro](https://github.com/juarendra/Zeapad-Pro-QMK-VIA).
 
 | Function | Pins |
 |---|---|
-| Row | `A0` |
-| Cols 0-11 | `A1 A2 A3 A4 A5 A6 A7 B0 B1 B2 B8 B12` |
-| Encoder 1 A/B | `C13` / `C14` |
-| Encoder 2 A/B | `B12` / `B8` |
-| Encoder 3 A/B | `B15` / `B13` |
-| Encoder 4 A/B | `C15` / `A10` |
-| WS2812 data | `B14` |
+| Keys 1-8 (direct to GND) | `B13 B14 B10 B1 B15 A8 B0 A7` |
+| Encoder pushes 1-4 (direct to GND) | `A15 B5 A6 A3` |
+| Encoder 1 A/B | `B3` / `B4` |
+| Encoder 2 A/B | `B6` / `B7` |
+| Encoder 3 A/B | `A5` / `A4` |
+| Encoder 4 A/B | `A2` / `A1` |
 
 Matrix positions `0-7` = keys, `8-11` = encoder pushes (E1-E4).
 

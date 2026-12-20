@@ -2,8 +2,6 @@
   "name": "Zeopad V3",
   "vendorId": "0x3454",
   "productId": "0x5446",
-  "keycodes": ["qmk_lighting"],
-  "menus": ["qmk_rgblight"],
   "matrix": {"rows": 1, "cols": 12},
   "layouts": {
     "keymap": [
