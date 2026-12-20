@@ -39,3 +39,31 @@ jobs:
           path: |
             qmk_firmware/*.bin
             qmk_firmware/.build/*.hex
+
+  build-vial:
+    name: zeopad/v3 vial
+    runs-on: ubuntu-latest
+    container: ghcr.io/qmk/qmk_cli
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Install vial-qmk tree
+        run: |
+          git clone --depth 1 https://github.com/vial-kb/vial-qmk.git vial-qmk
+          cd vial-qmk
+          git submodule update --init --depth 1 lib/chibios lib/chibios-contrib lib/printf lib/lufa
+          cp -r ../keyboards/zeopad keyboards/
+
+      - name: Compile Vial firmware
+        working-directory: vial-qmk
+        run: qmk compile -kb zeopad/v3 -km vial
+
+      - name: Upload Vial firmware
+        uses: actions/upload-artifact@v7
+        with:
+          name: zeopad_v3_vial
+          include-hidden-files: true
+          path: |
+            vial-qmk/*.bin
+            vial-qmk/.build/*.hex

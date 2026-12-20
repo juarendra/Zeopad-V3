@@ -1,0 +1,75 @@
+{
+  "name": "Zeopad V3",
+  "vendorId": "0x3454",
+  "productId": "0x5446",
+  "lighting": "none",
+  "matrix": {
+    "rows": 1,
+    "cols": 12
+  },
+  "customKeycodes": [
+    {"name": "MIDI_CC1",     "title": "MIDI Bank 1 (E1:CC1, E2:CC16, E3:CC31, E4:CC46)",  "shortName": "CC 1"},
+    {"name": "MIDI_CC2",     "title": "MIDI Bank 2 (E1:CC2, E2:CC17, E3:CC32, E4:CC47)",  "shortName": "CC 2"},
+    {"name": "MIDI_CC3",     "title": "MIDI Bank 3 (E1:CC3, E2:CC18, E3:CC33, E4:CC48)",  "shortName": "CC 3"},
+    {"name": "MIDI_CC4",     "title": "MIDI Bank 4 (E1:CC4, E2:CC19, E3:CC34, E4:CC49)",  "shortName": "CC 4"},
+    {"name": "MIDI_CC5",     "title": "MIDI Bank 5 (E1:CC5, E2:CC20, E3:CC35, E4:CC50)",  "shortName": "CC 5"},
+    {"name": "MIDI_CC6",     "title": "MIDI Bank 6 (E1:CC6, E2:CC21, E3:CC36, E4:CC51)",  "shortName": "CC 6"},
+    {"name": "MIDI_CC7",     "title": "MIDI Bank 7 (E1:CC7, E2:CC22, E3:CC37, E4:CC52)",  "shortName": "CC 7"},
+    {"name": "MIDI_CC8",     "title": "MIDI Bank 8 (E1:CC8, E2:CC23, E3:CC38, E4:CC53)",  "shortName": "CC 8"},
+    {"name": "MIDI_CC9",     "title": "MIDI Bank 9 (E1:CC9, E2:CC24, E3:CC39, E4:CC54)",  "shortName": "CC 9"},
+    {"name": "MIDI_CC10",    "title": "MIDI Bank 10 (E1:CC10, E2:CC25, E3:CC40, E4:CC55)", "shortName": "CC 10"},
+    {"name": "MIDI_CC11",    "title": "MIDI Bank 11 (E1:CC11, E2:CC26, E3:CC41, E4:CC56)", "shortName": "CC 11"},
+    {"name": "MIDI_ENCH1_1", "title": "Encoder 1 MIDI CC +1 (Value 65)",                  "shortName": "E1 CC+"},
+    {"name": "MIDI_ENCH1_2", "title": "Encoder 1 MIDI CC -1 (Value 63)",                  "shortName": "E1 CC-"},
+    {"name": "MIDI_ENCH2_1", "title": "Encoder 2 MIDI CC +1 (Value 65)",                  "shortName": "E2 CC+"},
+    {"name": "MIDI_ENCH2_2", "title": "Encoder 2 MIDI CC -1 (Value 63)",                  "shortName": "E2 CC-"},
+    {"name": "MIDI_ENCH3_1", "title": "Encoder 3 MIDI CC +1 (Value 65)",                  "shortName": "E3 CC+"},
+    {"name": "MIDI_ENCH3_2", "title": "Encoder 3 MIDI CC -1 (Value 63)",                  "shortName": "E3 CC-"},
+    {"name": "MIDI_ENCH4_1", "title": "Encoder 4 MIDI CC +1 (Value 65)",                  "shortName": "E4 CC+"},
+    {"name": "MIDI_ENCH4_2", "title": "Encoder 4 MIDI CC -1 (Value 63)",                  "shortName": "E4 CC-"}
+  ],
+  "layouts": {
+    "keymap": [
+      [
+        {"c": "#777777"},
+        "0,0\n\n\n\n\n\n\n\n\ne",
+        {"c": "#aaaaaa"},
+        "0,8",
+        {"c": "#777777"},
+        "0,1\n\n\n\n\n\n\n\n\ne",
+        {"x": 0.5},
+        "1,0\n\n\n\n\n\n\n\n\ne",
+        {"c": "#aaaaaa"},
+        "0,9",
+        {"c": "#777777"},
+        "1,1\n\n\n\n\n\n\n\n\ne"
+      ],
+      [
+        {"y": 0.35, "c": "#cccccc"},
+        "0,0",
+        "0,1",
+        "0,2",
+        "0,3",
+        {"x": 0.75, "c": "#777777"},
+        "2,0\n\n\n\n\n\n\n\n\ne",
+        {"c": "#aaaaaa"},
+        "0,10",
+        {"c": "#777777"},
+        "2,1\n\n\n\n\n\n\n\n\ne"
+      ],
+      [
+        {"c": "#cccccc"},
+        "0,4",
+        "0,5",
+        "0,6",
+        "0,7",
+        {"x": 0.75, "c": "#777777"},
+        "3,0\n\n\n\n\n\n\n\n\ne",
+        {"c": "#aaaaaa"},
+        "0,11",
+        {"c": "#777777"},
+        "3,1\n\n\n\n\n\n\n\n\ne"
+      ]
+    ]
+  }
+}

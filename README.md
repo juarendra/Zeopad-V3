@@ -51,8 +51,8 @@ Dibangun di atas mikrokontroler **STM32F401 Black Pill**, seluruh **8 tombol MX*
 | **Handwire Diagram** | [`DOC/Handwire Diagram Zeopad V3.pdf`](DOC/Handwire%20Diagram%20Zeopad%20V3.pdf) · [`.svg`](DOC/Handwire%20Diagram%20Zeopad%20V3.svg) · [`HANDWIRE_DIAGRAM.md`](DOC/HANDWIRE_DIAGRAM.md) | Skematik wiring direct-pin (tanpa dioda), kaki EC11, peta posisi fisik, & pinout STM32F401 Black Pill |
 | **File 3D Case & CAD** | [`3D/Case/`](3D/Case) (`Top Case.stl`, `Bottom Case.stl`, `Knob.stl`) · [`3D/zeopad v3.step`](3D/zeopad%20v3.step) | File 3D print case & knob, file CAD editable `.step`, serta gambar render |
 | **Konfigurasi VIA** | [`zeopadv3_via_definitions.json`](zeopadv3_via_definitions.json) | Definisi layout untuk tab **Design** di [usevia.app](https://usevia.app) |
-| **Firmware QMK** | [`keyboards/zeopad/`](keyboards/zeopad) | Source code firmware QMK (`info.json`, `keyboard.json`, `config.h`, `rules.mk`, `keymap.c`, ChibiOS) |
-| **CI Build Otomatis** | [`.github/workflows/build.yml`](.github/workflows/build.yml) | Otomatis compile `.hex` & `.bin` via Docker QMK CLI di GitHub Actions |
+| **Firmware QMK / Vial** | [`keyboards/zeopad/`](keyboards/zeopad) | Source code firmware QMK (`default` untuk VIA & `vial` untuk **Vial Web** di `vial.rocks`) |
+| **CI Build Otomatis** | [`.github/workflows/build.yml`](.github/workflows/build.yml) | Otomatis compile `zeopad_v3_default` (VIA) & `zeopad_v3_vial` (Vial) di GitHub Actions |
 
 ---
 
@@ -122,7 +122,20 @@ Zeopad V3 memakai wiring **Direct-Pin ke GND** (`DIRECT_PINS`), sehingga **tidak
 
 ---
 
-## Cara Menggunakan dengan VIA
+## Cara Menggunakan dengan Vial Web (`vial.rocks`) atau VIA
+
+### Opsi 1 — Vial Web (Rekomendasi, Tanpa Upload JSON)
+
+Jika menggunakan firmware **`zeopad_v3_vial`**, definisi layout & semua custom keycode MIDI sudah tertanam langsung di dalam firmware:
+
+1. Colok **Zeopad V3** ke PC via kabel USB-C data.
+2. Buka [vial.rocks](https://vial.rocks) di Chrome / Edge (atau aplikasi Vial Desktop).
+3. Klik **Start Vial** → pilih **Zeopad V3** → layout 8 tombol + 4 encoder (`CCW / Push / CW`) langsung muncul otomatis **tanpa perlu upload JSON**.
+4. Saat diminta unlock (untuk ubah Macro, Tap Dance, Combo, Key Override, atau QMK Settings), tahan **Key 1 + Key 4** bersamaan selama ~2 detik.
+
+### Opsi 2 — VIA (`usevia.app`)
+
+Jika menggunakan firmware **`zeopad_v3_default`**:
 
 1. Colok **Zeopad V3** ke PC via kabel USB-C data.
 2. Buka [usevia.app](https://usevia.app) di Chrome / Edge → tab **Settings** → aktifkan **Show Design Tab**.
@@ -142,13 +155,14 @@ Source keyboard berada di `keyboards/zeopad/`. Anda dapat mengunduh hasil compil
 # 1. Salin folder keyboard ke tree qmk_firmware
 cp -r keyboards/zeopad /path/to/qmk_firmware/keyboards/
 
-# 2a. Compile dengan Docker (QMK CLI image)
+# 2a. Compile firmware VIA (default) dengan Docker
 docker run --rm -v /path/to/qmk_firmware:/data -w /data \
     ghcr.io/qmk/qmk_cli qmk compile -kb zeopad/v3 -km default
 
-# 2b. ... atau dengan QMK CLI lokal
-cd /path/to/qmk_firmware
-qmk compile -kb zeopad/v3 -km default
+# 2b. Compile firmware Vial (untuk vial.rocks) terhadap tree vial-qmk
+cp -r keyboards/zeopad /path/to/vial-qmk/keyboards/
+docker run --rm -v /path/to/vial-qmk:/data -w /data \
+    ghcr.io/qmk/qmk_cli qmk compile -kb zeopad/v3 -km vial
 ```
 
 Output: `.build/zeopad_v3_default.hex` dan `zeopad_v3_default.bin`.
