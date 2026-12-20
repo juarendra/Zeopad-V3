@@ -4,6 +4,6 @@
 if SHIELD_ZEOPAD_V3
 
 config ZMK_KEYBOARD_NAME
-    default "Zeopad V3 Wireless"
+    default "Zeopad V3 BLE"
 
 endif
