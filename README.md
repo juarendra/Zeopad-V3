@@ -48,11 +48,13 @@ Dibangun di atas mikrokontroler **STM32F401 Black Pill**, seluruh **8 tombol MX*
 | Kategori | File / Folder | Keterangan |
 |---|---|---|
 | **Buku Panduan User** | [`DOC/Buku Panduan Zeopad V3.pdf`](DOC/Buku%20Panduan%20Zeopad%20V3.pdf) · [`PANDUAN_ZEOPAD_V3.md`](DOC/PANDUAN_ZEOPAD_V3.md) | Panduan lengkap pemakaian, VIA, macro, mode USB MIDI, update firmware, dan troubleshooting |
-| **Handwire Diagram** | [`DOC/Handwire Diagram Zeopad V3.pdf`](DOC/Handwire%20Diagram%20Zeopad%20V3.pdf) · [`.svg`](DOC/Handwire%20Diagram%20Zeopad%20V3.svg) · [`HANDWIRE_DIAGRAM.md`](DOC/HANDWIRE_DIAGRAM.md) | Skematik wiring direct-pin (tanpa dioda), kaki EC11, peta posisi fisik, & pinout STM32F401 Black Pill |
+| **Handwire Diagram (Wired)** | [`DOC/Handwire Diagram Zeopad V3.pdf`](DOC/Handwire%20Diagram%20Zeopad%20V3.pdf) · [`.svg`](DOC/Handwire%20Diagram%20Zeopad%20V3.svg) · [`HANDWIRE_DIAGRAM.md`](DOC/HANDWIRE_DIAGRAM.md) | Skematik wiring STM32F401 direct-pin (tanpa dioda), kaki EC11, & pinout Black Pill |
+| **Handwire Diagram (Wireless)** | [`DOC/Handwire Diagram Zeopad V3 Wireless (nice!nano).pdf`](DOC/Handwire%20Diagram%20Zeopad%20V3%20Wireless%20(nice!nano).pdf) · [`.svg`](DOC/Handwire%20Diagram%20Zeopad%20V3%20Wireless%20(nice!nano).svg) · [`HANDWIRE_WIRELESS_NICENANO.md`](DOC/HANDWIRE_WIRELESS_NICENANO.md) | Skematik wiring nice!nano v2 Matrix 3×4 + dioda 1N4148, 4× EC11, & LiPo 3.7V + saklar power |
 | **File 3D Case & CAD** | [`3D/Case/`](3D/Case) (`Top Case.stl`, `Bottom Case.stl`, `Knob.stl`) · [`3D/zeopad v3.step`](3D/zeopad%20v3.step) | File 3D print case & knob, file CAD editable `.step`, serta gambar render |
 | **Konfigurasi VIA** | [`zeopadv3_via_definitions.json`](zeopadv3_via_definitions.json) | Definisi layout untuk tab **Design** di [usevia.app](https://usevia.app) |
-| **Firmware QMK / Vial** | [`keyboards/zeopad/`](keyboards/zeopad) | Source code firmware QMK (`default` untuk VIA & `vial` untuk **Vial Web** di `vial.rocks`) |
-| **CI Build Otomatis** | [`.github/workflows/build.yml`](.github/workflows/build.yml) | Otomatis compile `zeopad_v3_default` (VIA) & `zeopad_v3_vial` (Vial) di GitHub Actions |
+| **Firmware QMK / Vial (Wired)** | [`keyboards/zeopad/`](keyboards/zeopad) | Source code firmware QMK (`default` untuk VIA & `vial` untuk **Vial Web** di `vial.rocks`) |
+| **Firmware ZMK (Wireless)** | [`zmk-wireless/`](zmk-wireless) · [`zmk-wireless/README.md`](zmk-wireless/README.md) | Shield & keymap ZMK v0.3 untuk **nice!nano v2** (Bluetooth 5-profile + **ZMK Studio**) |
+| **CI Build Otomatis** | [`build.yml`](.github/workflows/build.yml) · [`build-zmk.yml`](.github/workflows/build-zmk.yml) | Otomatis compile `zeopad_v3_default` (VIA), `zeopad_v3_vial` (Vial), & `zeopad_v3_wireless_zmk` (`.uf2`) |
 
 ---
 

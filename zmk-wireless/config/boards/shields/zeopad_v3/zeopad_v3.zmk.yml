@@ -1,0 +1,11 @@
+file_format: "1"
+id: zeopad_v3
+name: Zeopad V3 Wireless
+type: shield
+url: https://github.com/juarendra/Zeopad-V3
+requires:
+  - pro_micro
+features:
+  - keys
+  - encoder
+  - studio

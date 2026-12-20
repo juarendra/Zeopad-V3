@@ -1,0 +1,32 @@
+/*
+ * Copyright (c) 2026 Positron Electronic
+ * SPDX-License-Identifier: MIT
+ *
+ * Physical layout for ZMK Studio matching Zeopad V3 (3D/Top View.png):
+ *   Row 0 (y=125): K1, K2, K3, K4
+ *   Row 1 (y=225): K5, K6, K7, K8
+ *   Row 2 (knobs): E1 (0,0), E2 (200,0), E3 (425,75), E4 (425,225)
+ */
+
+#include <physical_layouts.dtsi>
+
+/ {
+    zeopad_v3_physical_layout: zeopad_v3_physical_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "Zeopad V3";
+        keys  //                     w   h    x    y   rot   rx   ry
+            = <&key_physical_attrs 100 100    0  125     0    0    0> /* K1 */
+            , <&key_physical_attrs 100 100  100  125     0    0    0> /* K2 */
+            , <&key_physical_attrs 100 100  200  125     0    0    0> /* K3 */
+            , <&key_physical_attrs 100 100  300  125     0    0    0> /* K4 */
+            , <&key_physical_attrs 100 100    0  225     0    0    0> /* K5 */
+            , <&key_physical_attrs 100 100  100  225     0    0    0> /* K6 */
+            , <&key_physical_attrs 100 100  200  225     0    0    0> /* K7 */
+            , <&key_physical_attrs 100 100  300  225     0    0    0> /* K8 */
+            , <&key_physical_attrs 100 100    0    0     0    0    0> /* E1 Push */
+            , <&key_physical_attrs 100 100  200    0     0    0    0> /* E2 Push */
+            , <&key_physical_attrs 100 100  425   75     0    0    0> /* E3 Push */
+            , <&key_physical_attrs 100 100  425  225     0    0    0> /* E4 Push */
+            ;
+    };
+};
